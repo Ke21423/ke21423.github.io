@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A computing student's notebook on network protocols, video streaming and data processing.">
+  <title>Fieldnotes — A computing student's portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="field.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="#top"><svg viewBox="0 0 36 32" aria-hidden="true"><path d="M1 24 10 8l9 16 8-16 8 16" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="19" cy="6" r="3" fill="#ec532a"/></svg>Fieldnotes</a>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a></nav>
+  </header>
+  <main id="main">
+    <section id="about" aria-labelledby="intro">
+      <div>
+        <p class="label"><span></span> Student portfolio</p>
+        <h1 id="intro">Following<br>the <em>signal.</em></h1>
+        <p class="intro">I’m a computing student learning how networks work. I write small Python programs and use packet captures to see what happens between two machines.</p>
+        <a class="button" href="#projects">Explore my projects <b aria-hidden="true">↘</b></a>
+      </div>
+      <figure>
+        <canvas width="1200" height="930" aria-hidden="true"></canvas>
+        <figcaption><span>Fig. 01</span> Signal landscape <i></i> Illustration</figcaption>
+      </figure>
+    </section>
+    <section id="projects" aria-labelledby="work">
+      <h2 id="work">Selected projects</h2>
+      <article>
+        <span class="number">01</span>
+        <div><h3>Streaming a video over sockets</h3><p>I sent the same clip over TCP and UDP, then checked the received frames against the source. Seeing one frame split across several datagrams helped me understand why the receiver needs to keep track of every piece.</p></div>
+        <small>Python · OpenCV · Wireshark</small>
+      </article>
+      <article>
+        <span class="number">02</span>
+        <div><h3>Testing a decision tree</h3><p>I trained a small decision tree on Spark’s sample data. The first five predictions all looked right. Grouping the full test set by label and prediction revealed a mistake I would have missed.</p></div>
+        <small>PySpark · MLlib</small>
+      </article>
+    </section>
+    <section id="skills" aria-label="Education and skills">
+      <div><h2>Education</h2><p>I study networking and distributed computing. My lab work connects topics such as DNS and transport protocols with hands-on experiments in Ubuntu.</p></div>
+      <div><h2>Skills in practice</h2><p>Python sockets and video processing<br>Packet inspection with Wireshark<br>Data processing with Hadoop and Spark<br>Web development with HTML, CSS and JavaScript</p></div>
+    </section>
+  </main>
+  <footer><span>Fieldnotes / Computing</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
